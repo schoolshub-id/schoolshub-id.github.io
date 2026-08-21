@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Metadata -->
+  <title>SchoolsHub — Ekosistem Pendidikan Digital Masa Depan</title>
+  <meta name="description" content="SchoolsHub adalah ekosistem pendidikan digital terlengkap di Indonesia: Smart LMS, Presensi IoT RFID & GPS, Notifikasi WhatsApp Orang Tua, AI Tutor, Gamifikasi XP, dan Manajemen 7 Peran dalam satu platform modern.">
+  <meta name="keywords" content="SchoolsHub, platform sekolah, aplikasi lms indonesia, absensi rfid sekolah, notifikasi whatsapp sekolah, ai tutor edukasi, edtech startup indonesia, kurikulum merdeka digital">
+  <meta name="author" content="SchoolsHub Indonesia">
+
+  <!-- Open Graph / Meta Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://schoolshub.id/">
+  <meta property="og:title" content="SchoolsHub — The Future of School, Connected Today.">
+  <meta property="og:description" content="Semua Tentang Sekolah. Dalam Satu Ekosistem Digital Terintegrasi.">
+  <meta property="og:image" content="https://schoolshub.id/assets/img/logo.png">
+
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563EB'><path d='M12 3L1 9l11 6 9-4.91V17h2V9L12 3z'/><path d='M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z'/></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       FLOATING GLASSMORPHISM NAVBAR
+       ======================================================================== -->
+  <header class="navbar-wrapper">
+    <nav class="navbar-pill" id="navbar">
+      <!-- Brand Logo -->
+      <a href="#" class="nav-brand">
+        <div class="brand-icon-box">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="brand-title">Schools<span>Hub</span></div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu">
+        <li><a href="#fitur" class="nav-link">Fitur</a></li>
+        <li><a href="#bento" class="nav-link">Bento Grid</a></li>
+        <li><a href="#peran" class="nav-link">7 Peran</a></li>
+        <li><a href="#ai-tutor" class="nav-link">AI Tutor <span style="background:rgba(139,92,246,0.15); color:#8B5CF6; font-size:0.68rem; padding:0.15rem 0.5rem; border-radius:999px; font-weight:800; margin-left:2px;">AI</span></a></li>
+        <li><a href="#absensi" class="nav-link">Presensi IoT</a></li>
+        <li><a href="#gamifikasi" class="nav-link">Gamifikasi</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a href="https://schoolshub.id/login" class="nav-btn-login">Masuk</a>
+        <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient nav-btn-cta">
+          <span>Daftar Gratis</span>
+          <i class="fas fa-arrow-right btn-arrow"></i>
+        </a>
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Buka Menu Navigasi">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <div class="nav-brand">
+          <div class="brand-icon-box">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="brand-title">Schools<span>Hub</span></div>
+        </div>
+        <button class="drawer-close" aria-label="Tutup Menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="#fitur"><i class="fas fa-star text-primary me-2"></i>Fitur Unggulan</a></li>
+        <li><a href="#bento"><i class="fas fa-cubes text-info me-2"></i>Bento Grid</a></li>
+        <li><a href="#peran"><i class="fas fa-users text-purple me-2"></i>7 Peran Pengguna</a></li>
+        <li><a href="#ai-tutor"><i class="fas fa-robot text-accent me-2"></i>AI Study Tutor</a></li>
+        <li><a href="#absensi"><i class="fas fa-id-card text-success me-2"></i>Presensi IoT & WA</a></li>
+        <li><a href="#gamifikasi"><i class="fas fa-trophy text-warning me-2"></i>Gamifikasi & Social</a></li>
+        <li><a href="#faq"><i class="fas fa-circle-question text-muted me-2"></i>Pusat Bantuan / FAQ</a></li>
+      </ul>
+      <div style="margin-top:auto; display:flex; flex-direction:column; gap:0.75rem;">
+        <a href="https://schoolshub.id/login" class="btn-modern btn-light-outline" style="width:100%;">Masuk Akun</a>
+        <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient" style="width:100%;">Mulai Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       HERO SECTION — HIGH IMPACT TECH STARTUP (3D LAYERED SHOWCASE)
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <!-- Ambient Glow & Mesh Elements -->
+    <div class="hero-bg-glow">
+      <div class="glow-orb-1"></div>
+      <div class="glow-orb-2"></div>
+      <div class="subtle-grid-pattern"></div>
+    </div>
+
+    <div class="container-custom">
+      <div class="hero-grid">
+        
+        <!-- Left Hero Copywriting -->
+        <div class="hero-content">
+          <div class="hero-badge-wrap">
+            <div class="badge-pill-live">
+              <span class="live-dot"></span>
+              <span>LIVE ECOSYSTEM • 2,500+ Learning Activities</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Sekolah Lebih <span class="gradient-text">Terhubung.</span><br>
+            Masa Depan Lebih <span class="gradient-text">Cerdas.</span>
+          </h1>
+
+          <p class="hero-description">
+            SchoolsHub menghadirkan ekosistem EdTech terlengkap yang menyatukan seluruh proses akademik, Smart LMS, absensi hardware IoT, AI Tutor, dan komunitas sekolah dalam satu platform modern.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient">
+              <span>Mulai Menggunakan SchoolsHub</span>
+              <i class="fas fa-arrow-right btn-arrow"></i>
+            </a>
+            <a href="#bento" class="btn-modern btn-light-outline">
+              <i class="fas fa-play-circle text-primary"></i>
+              <span>Jelajahi Ekosistem</span>
+            </a>
+          </div>
+
+          <div class="hero-social-proof">
+            <div class="proof-avatars">
+              <div class="proof-avatar" style="background:#2563EB;">AF</div>
+              <div class="proof-avatar" style="background:#06B6D4;">SR</div>
+              <div class="proof-avatar" style="background:#8B5CF6;">BW</div>
+              <div class="proof-avatar" style="background:#10B981;"><i class="fas fa-plus" style="font-size:0.65rem;"></i></div>
+            </div>
+            <div class="proof-text">
+              <strong>Terintegrasi untuk 7 Stakeholder</strong>
+              Siswa, Guru, Admin, Kurikulum, Kepsek, Yayasan & Ortu
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3D-Like Layered Product Showcase -->
+        <div class="hero-visual-wrapper">
+          <div class="product-stage">
+
+            <!-- Floating Card 1: Presensi Berhasil -->
+            <div class="floating-card float-card-1">
+              <div class="float-icon icon-green-glow">
+                <i class="fas fa-id-card"></i>
+              </div>
+              <div>
+                <div class="float-title" style="display:flex; align-items:center; gap:0.35rem;">
+                  <span>Presensi Berhasil</span>
+                  <span style="color:#10B981;">●</span>
+                </div>
+                <div class="float-sub">07:12 WIB • RFID Synced</div>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: +250 XP -->
+            <div class="floating-card float-card-2">
+              <div class="float-icon icon-orange-glow">
+                <i class="fas fa-fire"></i>
+              </div>
+              <div>
+                <div class="float-title" style="color:#D97706;">+250 XP Gained!</div>
+                <div class="float-sub">Kamu naik ke Level 12 🏆</div>
+              </div>
+            </div>
+
+            <!-- Floating Card 3: Quiz Baru -->
+            <div class="floating-card float-card-3">
+              <div class="float-icon icon-blue-glow">
+                <i class="fas fa-book-open"></i>
+              </div>
+              <div>
+                <div class="float-title">Quiz Baru Tersedia</div>
+                <div class="float-sub">Pemrograman Web BAB 4</div>
+              </div>
+            </div>
+
+            <!-- Floating Card 4: AI Tutor -->
+            <div class="floating-card float-card-4">
+              <div class="float-icon icon-purple-glow">
+                <i class="fas fa-robot"></i>
+              </div>
+              <div>
+                <div class="float-title" style="color:#fff;">AI Tutor Active</div>
+                <div class="float-sub" style="color:#CBD5E1;">Siap membantu 24/7 ✨</div>
+              </div>
+            </div>
+
+            <!-- Main High-Res Dashboard Mockup -->
+            <div class="main-dashboard-mockup">
+              <!-- Window Header -->
+              <div class="mockup-header-bar">
+                <div class="window-dots">
+                  <div class="dot red"></div>
+                  <div class="dot yellow"></div>
+                  <div class="dot green"></div>
+                </div>
+                <div class="mockup-url-pill">
+                  <i class="fas fa-lock text-primary"></i>
+                  <span>dashboard.schoolshub.id</span>
+                </div>
+                <span class="badge-xp-glow">
+                  <i class="fas fa-bolt"></i> Live Demo
+                </span>
+              </div>
+
+              <!-- Window Body -->
+              <div class="mockup-body">
+                <!-- User Profile Header -->
+                <div class="user-profile-bar">
+                  <div class="user-avatar-info">
+                    <div class="user-pic">AH</div>
+                    <div>
+                      <div class="user-name">Ahmad Fauzi</div>
+                      <div class="user-role">Siswa • Rekayasa Perangkat Lunak</div>
+                    </div>
+                  </div>
+                  <div class="badge-xp-glow">
+                    <i class="fas fa-trophy"></i>
+                    <span>Level 12 (1.450 XP)</span>
+                  </div>
+                </div>
+
+                <!-- Active Course Progress -->
+                <div class="course-progress-card">
+                  <div class="progress-header">
+                    <span style="color:#0B1020;"><i class="fas fa-code text-primary me-1"></i> Pemrograman Web & Aplikasi</span>
+                    <span style="color:#2563EB;">82% Selesai</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill"></div>
+                  </div>
+                </div>
+
+                <!-- Mini Stats Grid -->
+                <div class="mini-stats-grid">
+                  <div class="mini-stat-card">
+                    <div class="stat-label">
+                      <i class="fas fa-clock text-primary"></i>
+                      <span>Jadwal Pelajaran</span>
+                    </div>
+                    <div class="stat-val">08:00 - Praktikum Web</div>
+                  </div>
+                  <div class="mini-stat-card">
+                    <div class="stat-label">
+                      <i class="fab fa-whatsapp text-success"></i>
+                      <span>Notifikasi WA Ortu</span>
+                    </div>
+                    <div class="stat-val" style="color:#10B981;">Terkirim 07:12 WIB</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       LIVE ECOSYSTEM TICKER / TRUST BAR
+       ======================================================================== -->
+  <section class="ticker-section">
+    <div class="container-custom">
+      <div class="ticker-title">Satu Arsitektur Terintegrasi Untuk Seluruh Kebutuhan Sekolah Modern</div>
+      <div class="ticker-pills-row">
+        <span class="ticker-pill"><i class="fas fa-shield-halved text-primary"></i> Single Sign-On Multi-Role</span>
+        <span class="ticker-pill"><i class="fas fa-microchip text-info"></i> IoT RFID ESP32 Ready</span>
+        <span class="ticker-pill"><i class="fas fa-location-dot text-success"></i> Geofencing GPS Attendance</span>
+        <span class="ticker-pill"><i class="fab fa-whatsapp text-success"></i> Direct Fonnte WhatsApp API</span>
+        <span class="ticker-pill"><i class="fas fa-robot text-purple" style="color:#8B5CF6;"></i> AI Personalized Study Assistant</span>
+        <span class="ticker-pill"><i class="fas fa-fire text-warning"></i> Gamification XP & Leaderboards</span>
+        <span class="ticker-pill"><i class="fas fa-mobile-screen text-primary"></i> Android Flutter Ecosystem</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       BENTO GRID FEATURE SHOWCASE (ASYMMETRIC TECH STARTUP LAYOUT)
+       ======================================================================== -->
+  <section class="bento-section" id="bento">
+    <div class="container-custom">
+      <div class="section-header-center">
+        <div class="section-tag tag-blue">
+          <i class="fas fa-layer-group"></i> Next-Gen Architecture
+        </div>
+        <h2 class="section-heading-lg">Semua Kebutuhan Sekolah.<br>Dalam Format <span class="gradient-text">Bento Grid.</span></h2>
+        <p class="section-subtext">
+          Tinggalkan software kuno yang kaku dan terfragmentasi. SchoolsHub dirancang dengan arsitektur modular yang responsif, cepat, dan terhubung mulus.
+        </p>
+      </div>
+
+      <div class="bento-grid-container">
+
+        <!-- Bento 1: Large Smart LMS (Span 8) -->
+        <div class="bento-card bento-col-8">
+          <div class="bento-icon-header">
+            <div class="bento-icon-box" style="background:rgba(37,99,235,0.1); color:#2563EB;">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <span class="section-tag tag-blue" style="margin-bottom:0;">Smart LMS per BAB</span>
+          </div>
+          <h3 class="bento-card-title">Materi Terstruktur, Quiz Auto-Grade & Praktikum</h3>
+          <p class="bento-card-desc">
+            Siswa dapat membaca modul interaktif Markdown, menyimak video penjelasan, mengerjakan quiz pilihan ganda dengan auto-score, dan upload file praktikum tugas coding/desain/dokumen.
+          </p>
+
+          <div class="bento-visual-wrap">
+            <div class="course-chapters-preview">
+              <div class="chapter-row">
+                <div style="display:flex; align-items:center; gap:0.65rem;">
+                  <i class="fas fa-check-circle text-success"></i>
+                  <span>BAB 1: Pengenalan HTML5 & Semantik Web</span>
+                </div>
+                <span class="chapter-status-badge" style="background:#DCFCE7; color:#15803D;">Lulus (100)</span>
+              </div>
+              <div class="chapter-row">
+                <div style="display:flex; align-items:center; gap:0.65rem;">
+                  <i class="fas fa-spinner fa-spin text-primary"></i>
+                  <span>BAB 2: CSS Flexbox & Bento Grid Modern</span>
+                </div>
+                <span class="chapter-status-badge" style="background:#DBEAFE; color:#1E40AF;">Sedang Belajar</span>
+              </div>
+              <div class="chapter-row">
+                <div style="display:flex; align-items:center; gap:0.65rem;">
+                  <i class="fas fa-lock text-muted"></i>
+                  <span style="color:#64748B;">BAB 3: JavaScript ES6+ & Asynchronous API</span>
+                </div>
+                <span class="chapter-status-badge" style="background:#F1F5F9; color:#64748B;">Terkunci</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 2: WhatsApp Notification (Span 4) -->
+        <div class="bento-card bento-col-4">
+          <div class="bento-icon-header">
+            <div class="bento-icon-box" style="background:rgba(16,185,129,0.1); color:#10B981;">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <span class="section-tag tag-cyan" style="margin-bottom:0;">Instant Alert</span>
+          </div>
+          <h3 class="bento-card-title">Notifikasi WhatsApp Ortu</h3>
+          <p class="bento-card-desc">
+            Orang tua langsung tenang karena notifikasi kehadiran dan pengumuman sekolah otomatis terkirim via WhatsApp API.
+          </p>
+
+          <div class="bento-visual-wrap" style="background:#EBFDF3;">
+            <div class="whatsapp-chat-bubble">
+              <div class="wa-header">
+                <i class="fab fa-whatsapp"></i>
+                <span>SchoolsHub Official Notification</span>
+              </div>
+              <div>
+                Halo Ibu Siti, <strong>Ahmad Fauzi</strong> telah tercatat <strong>Hadir di Sekolah</strong> pada pukul <strong>07:12 WIB</strong> via mesin RFID Gerbang.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 3: Multi-Method Attendance (Span 4) -->
+        <div class="bento-card bento-col-4">
+          <div class="bento-icon-header">
+            <div class="bento-icon-box" style="background:rgba(6,182,212,0.1); color:#0891B2;">
+              <i class="fas fa-qrcode"></i>
+            </div>
+            <span class="section-tag tag-cyan" style="margin-bottom:0;">Hardware IoT</span>
+          </div>
+          <h3 class="bento-card-title">Absensi RFID & GPS</h3>
+          <p class="bento-card-desc">
+            Mendukung mesin hardware ESP32 RFID, geofencing GPS radius sekolah pada smartphone, dan presensi manual per mata pelajaran.
+          </p>
+          <div class="bento-visual-wrap">
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.85rem; font-weight:700;">
+              <span><i class="fas fa-wifi text-primary me-1"></i> Device ESP32-01</span>
+              <span style="color:#10B981;">Online (0.2s Sync)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 4: Gamification & XP Leaderboard (Span 4) -->
+        <div class="bento-card bento-col-4">
+          <div class="bento-icon-header">
+            <div class="bento-icon-box" style="background:rgba(245,158,11,0.1); color:#D97706;">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <span class="section-tag tag-purple" style="margin-bottom:0;">Gamification</span>
+          </div>
+          <h3 class="bento-card-title">XP, Badges & Ranking</h3>
+          <p class="bento-card-desc">
+            Siswa termotivasi menyelesaikan quiz & membaca modul untuk meraih XP, avatar frame langka, dan juara mingguan.
+          </p>
+          <div class="bento-visual-wrap">
+            <div class="rank-list-preview">
+              <div class="rank-item">
+                <span>🥇 1. Ahmad Fauzi</span>
+                <span style="color:#D97706;">1.450 XP</span>
+              </div>
+              <div class="rank-item">
+                <span>🥈 2. Nabila Putri</span>
+                <span style="color:#475569;">1.320 XP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 5: Social Feed & Community (Span 4) -->
+        <div class="bento-card bento-col-4">
+          <div class="bento-icon-header">
+            <div class="bento-icon-box" style="background:rgba(139,92,246,0.1); color:#8B5CF6;">
+              <i class="fas fa-comments"></i>
+            </div>
+            <span class="section-tag tag-purple" style="margin-bottom:0;">Social Network</span>
+          </div>
+          <h3 class="bento-card-title">Feed, Story & Forum Q&A</h3>
+          <p class="bento-card-desc">
+            Ekosistem jejaring sosial sekolah: berbagi story 24 jam momen sekolah, diskusi tanya jawab materi, dan showcase proyek siswa.
+          </p>
+          <div class="bento-visual-wrap">
+            <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.82rem; font-weight:700;">
+              <span style="background:linear-gradient(135deg,#8B5CF6,#EC4899); color:#fff; padding:0.25rem 0.6rem; border-radius:999px;">📸 Story 24 Jam</span>
+              <span>12 Update Baru</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE 7 ROLES ECOSYSTEM EXPLORER
+       ======================================================================== -->
+  <section class="roles-section" id="peran">
+    <div class="container-custom">
+      <div class="section-header-center">
+        <div class="section-tag tag-purple">
+          <i class="fas fa-users"></i> Multi-Role Architecture
+        </div>
+        <h2 class="section-heading-lg">Satu Platform Terintegrasi.<br>Khusus Untuk <span class="gradient-text">7 Peran Pengguna.</span></h2>
+        <p class="section-subtext">
+          Setiap pemangku kepentingan memiliki kontrol, dashboard, dan alat kerja yang disesuaikan secara presisi dengan tanggung jawab mereka.
+        </p>
+      </div>
+
+      <!-- Role Selector Tabs -->
+      <div class="roles-tabs-wrapper">
+        <button class="role-tab-btn active" data-role="siswa"><i class="fas fa-graduation-cap"></i> 1. Siswa</button>
+        <button class="role-tab-btn" data-role="guru"><i class="fas fa-chalkboard-user"></i> 2. Guru</button>
+        <button class="role-tab-btn" data-role="admin"><i class="fas fa-user-gear"></i> 3. Admin Sekolah</button>
+        <button class="role-tab-btn" data-role="kurikulum"><i class="fas fa-book-bookmark"></i> 4. Kurikulum</button>
+        <button class="role-tab-btn" data-role="kepsek"><i class="fas fa-school"></i> 5. Kepala Sekolah</button>
+        <button class="role-tab-btn" data-role="yayasan"><i class="fas fa-landmark"></i> 6. Yayasan / Pengawas</button>
+        <button class="role-tab-btn" data-role="ortu"><i class="fas fa-users-viewfinder"></i> 7. Orang Tua / Wali</button>
+      </div>
+
+      <!-- Dynamic Stage Preview -->
+      <div class="role-display-stage">
+        <div class="role-grid-layout">
+          
+          <div class="role-info-content">
+            <span class="section-tag tag-blue" id="roleTag">STUDENT EXPERIENCE</span>
+            <h3 id="roleTitle">Pengalaman Belajar Interaktif untuk Siswa 🎓</h3>
+            <p class="role-info-desc" id="roleDesc">
+              Akses materi interaktif berformat Markdown, video penjelasan, kerjakan quiz pilihan ganda auto-grade, kirim tugas praktikum, pantau XP & leaderboard gamifikasi, dan kembangkan portofolio karya digital.
+            </p>
+            <ul class="role-features-list" id="roleList">
+              <li><i class="fas fa-circle-check"></i> <span>LMS Terstruktur per BAB dengan status progress real-time</span></li>
+              <li><i class="fas fa-circle-check"></i> <span>Quiz interaktif dengan auto-score & limitasi percobaan</span></li>
+              <li><i class="fas fa-circle-check"></i> <span>Gamifikasi XP, Badges, Daily Missions & Avatar Shop</span></li>
+              <li><i class="fas fa-circle-check"></i> <span>Rapor digital transparan langsung dari dashboard</span></li>
+            </ul>
+            <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient">
+              <span>Jelajahi Peran Ini</span>
+              <i class="fas fa-arrow-right btn-arrow"></i>
+            </a>
+          </div>
+
+          <div class="role-interactive-preview">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem; padding-bottom:0.75rem; border-bottom:1px solid #E2E8F0;">
+              <div style="font-weight:800; font-size:0.95rem; color:#0B1020;" id="rolePreviewTitle">Dashboard Siswa: Ahmad Fauzi</div>
+              <span class="section-tag tag-blue" style="margin:0; font-size:0.72rem;" id="rolePreviewBadge">Level 12 (1.450 XP)</span>
+            </div>
+            <div id="rolePreviewContent">
+              <!-- Content injected via JavaScript based on role -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FUTURISTIC DARK SECTION — AI TUTOR INTERACTIVE CHAT
+       ======================================================================== -->
+  <section class="ai-dark-section" id="ai-tutor">
+    <div class="ai-bg-glow-1"></div>
+    <div class="ai-bg-glow-2"></div>
+
+    <div class="container-custom">
+      <div class="ai-grid-layout">
+        
+        <!-- Left AI Pitch -->
+        <div>
+          <div class="section-tag tag-dark">
+            <i class="fas fa-sparkles text-cyan"></i> Future of Education
+          </div>
+          <h2 class="section-heading-lg" style="color:#ffffff;">
+            Belajar Tanpa Batas Bersama <span class="gradient-text">AI Study Tutor.</span> 🤖
+          </h2>
+          <p class="section-subtext" style="color:#94A3B8; margin-bottom:2rem;">
+            Tidak perlu menunggu jam kelas dimulai untuk memahami konsep sulit. AI Tutor SchoolsHub siap menjelaskan teori pemrograman, rumus matematika, atau konfigurasi jaringan secara personal 24/7.
+          </p>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:2.5rem;">
+            <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:1.25rem;">
+              <div style="color:#06B6D4; font-weight:800; margin-bottom:0.35rem;"><i class="fas fa-brain me-1"></i> Kontekstual BAB</div>
+              <div style="color:#94A3B8; font-size:0.85rem;">Terhubung langsung dengan silabus modul mata pelajaran yang sedang dipelajari.</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:1.25rem;">
+              <div style="color:#8B5CF6; font-weight:800; margin-bottom:0.35rem;"><i class="fas fa-comments me-1"></i> Gaya Bahasa Ramah</div>
+              <div style="color:#94A3B8; font-size:0.85rem;">Penjelasan dibuat santai dan mudah dipahami dengan analogi nyata.</div>
+            </div>
+          </div>
+
+          <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient">
+            <span>Daftar Akses Awal AI Tutor</span>
+            <i class="fas fa-arrow-right btn-arrow"></i>
+          </a>
+        </div>
+
+        <!-- Right Interactive AI Simulator Device -->
+        <div class="ai-chat-device">
+          <div class="ai-device-header">
+            <div class="ai-status-indicator">
+              <div class="ai-avatar-orb">
+                <i class="fas fa-robot text-white"></i>
+              </div>
+              <div class="ai-name-box">
+                <h4>SchoolsHub AI Tutor</h4>
+                <span><i class="fas fa-circle" style="font-size:0.5rem;"></i> Model v2.4 Active</span>
+              </div>
+            </div>
+            <span class="badge-xp-glow" style="background:rgba(139,92,246,0.2); border-color:rgba(139,92,246,0.4); color:#C084FC;">
+              Interactive Demo
+            </span>
+          </div>
+
+          <div class="ai-chat-canvas" id="aiChatCanvas">
+            <!-- Initial Chat Messages -->
+            <div class="bubble-ai">
+              <div style="font-weight:800; color:#06B6D4; margin-bottom:0.35rem; font-size:0.8rem; display:flex; align-items:center; gap:0.4rem;">
+                <span>🤖 AI Tutor:</span>
+              </div>
+              <div>
+                Halo! Saya AI Study Tutor SchoolsHub. Ada materi pelajaran atau konsep coding yang ingin kamu tanyakan hari ini?
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Prompts Buttons -->
+          <div class="ai-quick-prompts">
+            <button class="quick-prompt-btn" data-query="Jelaskan cara kerja CSS Grid Layout untuk Bento Grid">📐 Apa itu Bento Grid?</button>
+            <button class="quick-prompt-btn" data-query="Kenapa array_map di PHP lebih bersih dari foreach?">🐘 Fungsi array_map di PHP</button>
+            <button class="quick-prompt-btn" data-query="Bagaimana alur kerja mesin RFID ESP32 ke WhatsApp?">📟 Alur Presensi RFID IoT</button>
+          </div>
+
+          <!-- AI Chat Input Bar -->
+          <div class="ai-input-bar">
+            <input type="text" id="aiChatInput" placeholder="Ketik pertanyaan kamu di sini..." autocomplete="off">
+            <button class="ai-send-btn" id="aiSendBtn" aria-label="Kirim Pesan">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       MULTI-METHOD ATTENDANCE & IOT HARDWARE
+       ======================================================================== -->
+  <section class="attendance-section" id="absensi">
+    <div class="container-custom">
+      <div class="section-header-center">
+        <div class="section-tag tag-cyan">
+          <i class="fas fa-fingerprint"></i> Precision Tracking
+        </div>
+        <h2 class="section-heading-lg">Tiga Metode Presensi.<br><span class="gradient-text">Terintegrasi Otomatis.</span></h2>
+        <p class="section-subtext">
+          Dari perangkat keras IoT RFID di gerbang sekolah, absensi berbasis lokasi GPS radius pada HP siswa, hingga pencatatan manual guru.
+        </p>
+      </div>
+
+      <div class="attendance-grid">
+        <!-- 1. RFID ESP32 -->
+        <div class="attendance-card">
+          <div class="attendance-icon-wrap" style="background:rgba(37,99,235,0.1); color:#2563EB;">
+            <i class="fas fa-microchip"></i>
+          </div>
+          <h3 style="font-size:1.35rem; margin-bottom:0.75rem;">1. Perangkat RFID (ESP32)</h3>
+          <p style="color:#64748B; font-size:0.95rem; line-height:1.6; margin-bottom:1.5rem;">
+            Siswa cukup tap kartu pelajar RFID di mesin gerbang. Data masuk/pulang tercatat seketika dalam 0.2 detik dan memicu pesan WhatsApp ke orang tua.
+          </p>
+          <div style="margin-top:auto; padding-top:1rem; border-top:1px solid #E2E8F0;">
+            <button class="btn-modern btn-light-outline" id="simulateTapBtn" style="width:100%; padding:0.65rem 1rem; font-size:0.85rem;">
+              <i class="fas fa-id-card me-2"></i>Simulasikan Tap RFID
+            </button>
+            <div id="tapResultCard" style="display:none; margin-top:0.75rem;"></div>
+          </div>
+        </div>
+
+        <!-- 2. GPS Geofencing -->
+        <div class="attendance-card">
+          <div class="attendance-icon-wrap" style="background:rgba(16,185,129,0.1); color:#10B981;">
+            <i class="fas fa-location-crosshairs"></i>
+          </div>
+          <h3 style="font-size:1.35rem; margin-bottom:0.75rem;">2. Absensi GPS Geofencing</h3>
+          <p style="color:#64748B; font-size:0.95rem; line-height:1.6; margin-bottom:1.5rem;">
+            Presensi berbasis titik koordinat radius sekolah melalui smartphone siswa atau guru. Dilengkapi pengajuan surat izin dan sakit secara digital.
+          </p>
+          <div style="margin-top:auto; padding-top:1rem; border-top:1px solid #E2E8F0; font-size:0.85rem; color:#10B981; font-weight:700;">
+            <i class="fas fa-shield-check me-1"></i> Anti Fake GPS & Radius Locking
+          </div>
+        </div>
+
+        <!-- 3. Manual Pertemuan Kelas -->
+        <div class="attendance-card">
+          <div class="attendance-icon-wrap" style="background:rgba(245,158,11,0.1); color:#D97706;">
+            <i class="fas fa-clipboard-user"></i>
+          </div>
+          <h3 style="font-size:1.35rem; margin-bottom:0.75rem;">3. Presensi Tatap Muka Kelas</h3>
+          <p style="color:#64748B; font-size:0.95rem; line-height:1.6; margin-bottom:1.5rem;">
+            Guru mencatat kehadiran siswa per jam mata pelajaran. Rekap presensi otomatis terakumulasi langsung ke lembar rapor akhir semester.
+          </p>
+          <div style="margin-top:auto; padding-top:1rem; border-top:1px solid #E2E8F0; font-size:0.85rem; color:#2563EB; font-weight:700;">
+            <i class="fas fa-file-excel me-1"></i> Export 1-Klik ke Microsoft Excel
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       GAMIFICATION & SOCIAL COMMUNITY SECTION
+       ======================================================================== -->
+  <section class="gamification-section" id="gamifikasi">
+    <div class="container-custom">
+      <div class="section-header-center">
+        <div class="section-tag tag-purple">
+          <i class="fas fa-fire"></i> Gen Z Engagement
+        </div>
+        <h2 class="section-heading-lg">Belajar Jadi Menyenangkan.<br>Seperti <span class="gradient-text">Bermain Game.</span> 🏆</h2>
+        <p class="section-subtext">
+          Tingkatkan motivasi belajar siswa dengan sistem penghargaan XP, papan peringkat mingguan, dan jejaring sosial komunitas yang suportif.
+        </p>
+      </div>
+
+      <div class="gami-showcase-grid">
+        <div class="gami-card">
+          <div class="gami-emoji">🎖️</div>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">XP & Level System</h3>
+          <p style="color:#64748B; font-size:0.88rem;">Kumpulkan XP setiap kali membaca modul, menyelesaikan quiz, dan lulus ujian.</p>
+        </div>
+        <div class="gami-card">
+          <div class="gami-emoji">🥇</div>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">Leaderboard Mingguan</h3>
+          <p style="color:#64748B; font-size:0.88rem;">Papan peringkat kelas & sekolah untuk mengapresiasi siswa paling konsisten.</p>
+        </div>
+        <div class="gami-card">
+          <div class="gami-emoji">🎯</div>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">Daily Missions</h3>
+          <p style="color:#64748B; font-size:0.88rem;">Selesaikan misi harian untuk melipatgandakan streak belajar dan bonus reward.</p>
+        </div>
+        <div class="gami-card">
+          <div class="gami-emoji">🛍️</div>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">Avatar & Badge Shop</h3>
+          <p style="color:#64748B; font-size:0.88rem;">Tukarkan koin XP dengan bingkai profil eksklusif dan lencana prestasi digital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FAQ ACCORDION SECTION
+       ======================================================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container-custom">
+      <div class="section-header-center">
+        <div class="section-tag tag-blue">
+          <i class="fas fa-circle-question"></i> Help Center
+        </div>
+        <h2 class="section-heading-lg">Pertanyaan Sering <span class="gradient-text">Diajukan.</span></h2>
+        <p class="section-subtext">
+          Semua yang perlu Anda ketahui mengenai integrasi dan penggunaan platform SchoolsHub.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-card open">
+          <div class="faq-header">
+            <span>Apa itu SchoolsHub?</span>
+            <div class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-body">
+            SchoolsHub adalah ekosistem platform pendidikan digital all-in-one yang menyatukan LMS terstruktur per BAB (Quiz, Essay, Praktikum), Absensi multi-metode (Hardware RFID ESP32, GPS Geofencing, Tatap Muka), Notifikasi otomatis WhatsApp Orang Tua via Fonnte, AI Study Tutor, Gamifikasi XP, serta tata kelola 7 peran pengguna.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-card">
+          <div class="faq-header">
+            <span>Siapa saja 7 peran stakeholder yang didukung?</span>
+            <div class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-body">
+            SchoolsHub dirancang khusus dengan portal dashboard terpisah untuk 7 peran: Admin Sekolah, Kurikulum, Kepala Sekolah, Yayasan / Pengawas, Guru Pengajar, Siswa, dan Orang Tua / Wali Siswa.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-card">
+          <div class="faq-header">
+            <span>Bagaimana cara kerja notifikasi WhatsApp ke Orang Tua?</span>
+            <div class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-body">
+            Ketika siswa melakukan tap kartu RFID di mesin gerbang atau absensi via GPS, webhook sistem SchoolsHub seketika mengirimkan notifikasi rincian jam kehadiran (masuk/pulang/izin) langsung ke nomor WhatsApp orang tua yang terdaftar.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-card">
+          <div class="faq-header">
+            <span>Apakah SchoolsHub dapat digunakan secara gratis?</span>
+            <div class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-body">
+            Ya! SchoolsHub berkomitmen mendukung kemajuan transformasi digital sekolah di Indonesia dengan menyediakan akses platform yang mudah digunakan dan dapat dimulai secara gratis.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-card">
+          <div class="faq-header">
+            <span>Apakah tersedia aplikasi mobile untuk smartphone?</span>
+            <div class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-body">
+            Ya. SchoolsHub mendukung aplikasi mobile Android Flutter dengan integrasi penuh push notifications Firebase Cloud Messaging (FCM), mode offline, dan akses dashboard lengkap.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FINAL HIGH-CONVERSION CTA BANNER
+       ======================================================================== -->
+  <section class="final-cta-section">
+    <div class="container-custom">
+      <div class="cta-glow-box">
+        <div class="cta-glow-circle"></div>
+        <div class="cta-glow-circle-2"></div>
+
+        <div class="cta-content-relative">
+          <div class="brand-icon-box" style="margin:0 auto 1.5rem auto; width:54px; height:54px; font-size:1.6rem;">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h2 class="cta-heading">Saatnya Membangun Masa Depan Pendidikan Sekolah Anda.</h2>
+          <p class="cta-subtext">
+            Bergabunglah dengan ekosistem pendidikan modern yang lebih cerdas, transparan, dan menyenangkan bersama SchoolsHub.
+          </p>
+          <div class="cta-buttons-group">
+            <a href="https://schoolshub.id/register" class="btn-modern btn-primary-gradient" style="padding:1rem 2.25rem; font-size:1.05rem;">
+              <span>Mulai Gunakan SchoolsHub Gratis</span>
+              <i class="fas fa-arrow-right btn-arrow"></i>
+            </a>
+            <a href="https://wa.me/6285171199360" target="_blank" class="btn-modern btn-glass" style="padding:1rem 2.25rem; font-size:1.05rem;">
+              <i class="fab fa-whatsapp text-success" style="font-size:1.2rem;"></i>
+              <span>Konsultasi WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       MODERN STARTUP FOOTER
+       ======================================================================== -->
+  <footer class="main-footer">
+    <div class="container-custom">
+      
+      <div class="footer-top-grid">
+        <!-- Brand Col -->
+        <div class="footer-brand-info">
+          <div class="nav-brand">
+            <div class="brand-icon-box">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="footer-brand-title">Schools<span style="color:#06B6D4;">Hub</span></div>
+          </div>
+          <p class="footer-desc">
+            Platform Sistem Informasi Manajemen Sekolah & Ekosistem Edukasi Terpadu Generasi Baru Indonesia.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com/schoolshub.id" class="social-icon-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/6285171199360" class="social-icon-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://github.com" class="social-icon-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 1: Fitur Platform -->
+        <div>
+          <div class="footer-col-title">Fitur Platform</div>
+          <ul class="footer-nav-list">
+            <li><a href="#fitur">Smart LMS & Materi BAB</a></li>
+            <li><a href="#absensi">Presensi IoT RFID & GPS</a></li>
+            <li><a href="#ai-tutor">AI Study Tutor 24/7</a></li>
+            <li><a href="#gamifikasi">Gamifikasi XP & Ranking</a></li>
+            <li><a href="#bento">Notifikasi WhatsApp Ortu</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: 7 Peran Stakeholder -->
+        <div>
+          <div class="footer-col-title">7 Peran Pengguna</div>
+          <ul class="footer-nav-list">
+            <li><a href="#peran">Portal Siswa & Guru</a></li>
+            <li><a href="#peran">Admin & Kurikulum</a></li>
+            <li><a href="#peran">Kepala Sekolah</a></li>
+            <li><a href="#peran">Yayasan / Pengawas</a></li>
+            <li><a href="#peran">Orang Tua / Wali</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Kontak & Dukungan -->
+        <div>
+          <div class="footer-col-title">Kontak & Dukungan</div>
+          <ul class="footer-nav-list">
+            <li><a href="https://wa.me/6285171199360"><i class="fas fa-phone me-1"></i> +62 851-7119-9360</a></li>
+            <li><a href="mailto:support@schoolshub.id"><i class="fas fa-envelope me-1"></i> support@schoolshub.id</a></li>
+            <li><a href="https://schoolshub.id/artikel">Pusat Artikel & Berita</a></li>
+            <li><a href="#faq">Pusat Bantuan & FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; 2026 SchoolsHub Indonesia. All rights reserved. Building the future of education technology.
+        </div>
+        <div class="status-badge-footer">
+          <span class="live-dot" style="background:#34D399; width:6px; height:6px;"></span>
+          <span>All Systems Operational (99.98% Uptime)</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MOBILE BOTTOM NAVIGATION BAR
+       ======================================================================== -->
+  <div class="mobile-bottom-nav">
+    <div class="bn-grid">
+      <a href="#hero" class="bn-link active">
+        <i class="fas fa-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#bento" class="bn-link">
+        <i class="fas fa-cubes"></i>
+        <span>Fitur</span>
+      </a>
+      <a href="#ai-tutor" class="bn-link">
+        <i class="fas fa-robot"></i>
+        <span>AI Tutor</span>
+      </a>
+      <a href="#peran" class="bn-link">
+        <i class="fas fa-users"></i>
+        <span>7 Peran</span>
+      </a>
+      <a href="https://schoolshub.id/login" class="bn-link" style="color:#2563EB; font-weight:800;">
+        <i class="fas fa-sign-in-alt"></i>
+        <span>Masuk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Engine -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
